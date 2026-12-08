@@ -4,7 +4,7 @@ pipeline{
 	
 	}
 	agent {
-        label 'windows-slave'
+        label 'myWindowsSlave'
     }
 	stages{
 			stage('checkout')
