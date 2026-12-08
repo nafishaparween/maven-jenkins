@@ -3,7 +3,7 @@ pipeline{
 			maven 'Win_M2_HOME'
 	
 	}
-	agent 'windows-slave'
+	agent windows-slave
 	stages{
 			stage('checkout')
 				{
