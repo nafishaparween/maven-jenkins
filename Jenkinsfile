@@ -1,9 +1,9 @@
 pipeline{
-	tools{jdk 'JAVA_HOME'
-			maven 'M2_HOME'
+	tools{jdk 'Win_JAVA_HOME'
+			maven 'Win_M2_HOME'
 	
 	}
-	agent any
+	agent 'myWindowsSlave'
 	stages{
 			stage('checkout')
 				{
